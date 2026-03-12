@@ -1,3 +1,4 @@
 # Calculadora Básica
-# Desenvolvedor A: Implementar a função de soma aqui
-# Desenvolvedor B: Implementar a função de subtração aqui
+# Desenvolvedor A: def soma(a, b): return a + b
+# Desenvolvedor B: def subtracao(a, b): return a - b
+
